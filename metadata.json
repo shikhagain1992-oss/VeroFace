@@ -1,0 +1,6 @@
+{
+  "name": "VeroFace",
+  "description": "Fast on-device face detection, recognition, and verification powered by CameraX, MediaPipe, LiteRT MobileFaceNet, and Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
